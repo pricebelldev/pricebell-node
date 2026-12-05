@@ -31,7 +31,7 @@ export class PriceBellTransportError extends PriceBellError {
 export class PriceBellApiError extends PriceBellError {
   readonly status: number;
   readonly errorMessage: string | undefined;
-  /** The API's `error.code` (`api_limit`, `rate_limited`, `invalid_product`…). */
+  /** The API's `error.code` (`api_limit`, `invalid_product`…). */
   readonly errorCode: string | undefined;
   readonly responseBody: unknown;
   readonly rawResponse: RawResponse;

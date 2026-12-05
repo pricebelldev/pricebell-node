@@ -79,7 +79,7 @@ try {
 | `PriceBellApiError`              | The API answered with a non-2xx status (`status`, `errorCode`, `message`, `responseBody`). |
 | `PriceBellResponseDecodingError` | A success response could not be decoded.                                                   |
 
-All of them extend `PriceBellError`. Common statuses: `400` invalid parameters, `401` invalid API key, `402` the free plan's monthly requests are used up, `429` rate limit exceeded.
+All of them extend `PriceBellError`. Common statuses: `400` invalid parameters, `401` invalid API key, `402` the free plan's monthly requests are used up (`api_limit`), `429` rate limit exceeded.
 
 ## Retries
 
