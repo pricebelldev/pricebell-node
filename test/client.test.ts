@@ -243,7 +243,7 @@ describe("requests", () => {
   it("reads the nested error message", async () => {
     const { fetch } = mockFetch(() =>
       jsonResponse(
-        { error: { code: "rate_limited", message: "No credits left" } },
+        { error: { code: "api_limit", message: "No credits left" } },
         402,
       ),
     );
@@ -251,7 +251,7 @@ describe("requests", () => {
     const error = await client.getAccount().catch((e: unknown) => e);
     assert.ok(error instanceof PriceBellApiError);
     assert.equal(error.errorMessage, "No credits left");
-    assert.equal(error.errorCode, "rate_limited");
+    assert.equal(error.errorCode, "api_limit");
   });
 
   it("calls every documented endpoint on its path", async () => {
