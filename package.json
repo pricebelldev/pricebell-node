@@ -1,6 +1,6 @@
 {
   "name": "@pricebell/sdk",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "Official Node.js and TypeScript SDK for the PriceBell Google Shopping price tracking API.",
   "type": "module",
   "main": "./dist/index.js",
